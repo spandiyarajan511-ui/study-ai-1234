@@ -188,8 +188,9 @@ RULES:
 
             try:
                 response = client.models.generate_content(
-                    model=model,
-                    contents=prompt
+    model=model,
+    contents=prompt
+)
                 )
 
                 if response.text:
